@@ -1,3 +1,5 @@
+![BootsAgentAI banner](./assets/banner.png)
+
 I'm a Principal AI Engineer who builds production AI systems on governed infrastructure.  Over the last year I architected and shipped three production multi-tenant AI systems (askboots.com, myboots.ai, agentboots.ai) on Postgres row-level security, pgvector, queue-backed workers, and blocking CI — 300+ structural commits in a 90-day window without loosening the gate. 
 
 Before that, I was senior technical lead and architect on McHire at McDonald's, the conversational AI hiring platform serving 14,000 restaurants and 200,000 annual hires, across engineering, vendor, and operations teams.
