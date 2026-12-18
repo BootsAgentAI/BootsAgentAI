@@ -1,4 +1,4 @@
-![BootsAgentAI banner](./assets/banner.png)
+![BootsAgentAI banner](./assets/banner.jpeg)
 
 I'm a Principal AI Engineer who builds production AI systems on governed infrastructure.  Over the last year I architected and shipped three production multi-tenant AI systems (askboots.com, myboots.ai, agentboots.ai) on Postgres row-level security, pgvector, queue-backed workers, and blocking CI — 300+ structural commits in a 90-day window without loosening the gate. 
 
