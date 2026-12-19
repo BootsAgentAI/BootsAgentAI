@@ -15,7 +15,7 @@ can own and operate after handoff.
 
 ## Start here
 - [AI Governance Playbooks](https://github.com/BootsAgentAI/boots-field-cards) — the flagship
-- [Case studies](link) — the shipped work behind the playbooks
+- [Explore the interactive playbook](https://bootsagentai.github.io/boots-field-cards/#agent)
 - [AI Governance Playbooks](https://github.com/BootsAgentAI/boots-field-cards)
 - [Runnable agent demo](coming soon)
 
