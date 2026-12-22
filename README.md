@@ -14,10 +14,9 @@ can own and operate after handoff.
 - 📋 **Cheat sheets** — the one-pagers I reach for on real projects
 
 ## Start here
-- [AI Governance Playbooks](https://github.com/BootsAgentAI/boots-field-cards) — the flagship
-- [Explore the interactive playbook](https://bootsagentai.github.io/boots-field-cards/#agent)
-- [AI Governance Playbooks](https://github.com/BootsAgentAI/boots-field-cards)
-- [Runnable agent demo](coming soon)
+- 🗺️ [Field map for production agents](https://bootsagentai.github.io/boots-field-cards/#agent) — harness first, agent last
+- 🛡️ [AI governance playbooks & field cards](https://github.com/BootsAgentAI/boots-field-cards) — the flagship repo
+- 📋 [Cheatsheets](https://github.com/BootsAgentAI/boots-field-cards#field-cards-and-cheatsheets) — print-and-keep one-pagers
 
 📍 Aurora, IL · 🌐 [bootsagentai.com](https://bootsagentai.com) · 💼 [LinkedIn](https://linkedin.com/in/bootsonthegroundai)
 Email:  damaracarlentine@gmail.com · damara@bootsagentai.com
